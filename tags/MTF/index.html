@@ -1,0 +1,396 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>标签: MTF | Yuki</title><meta name="author" content="晴雪、Yuki"><meta name="copyright" content="晴雪、Yuki"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta property="og:type" content="website">
+<meta property="og:title" content="Yuki">
+<meta property="og:url" content="https://yuki200808.github.io/tags/MTF/index.html">
+<meta property="og:site_name" content="Yuki">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://yuki200808.github.io/img/123.jpg">
+<meta property="article:author" content="晴雪、Yuki">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://yuki200808.github.io/img/123.jpg"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="https://yuki200808.github.io/tags/MTF/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css?v=5.7.0"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.min.css" media="print" onload="this.media='all'"><script>
+    (() => {
+      
+    const saveToLocal = {
+      set: (key, value, ttl) => {
+        const data = { value }
+
+        if (ttl != null) {
+          data.expiry = Date.now() + ttl * 86400000
+        }
+
+        localStorage.setItem(key, JSON.stringify(data))
+      },
+      get: key => {
+        const itemStr = localStorage.getItem(key)
+        if (!itemStr) return
+
+        try {
+          const data = JSON.parse(itemStr)
+
+          if (data.expiry && Date.now() > data.expiry) {
+            localStorage.removeItem(key)
+            return
+          }
+
+          return data.value
+        } catch {
+          localStorage.removeItem(key)
+        }
+      }
+    }
+
+    const scriptCache = new Map()
+    const cssCache = new Map()
+    window.btf = {
+      saveToLocal,
+      getScript: (url, attr = {}) => {
+        if (scriptCache.has(url)) {
+          return scriptCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const script = document.createElement('script')
+
+          script.src = url
+          script.async = true
+
+          for (const key in attr) {
+            script.setAttribute(key, attr[key])
+          }
+
+          script.onload = resolve
+          script.onerror = reject
+
+          document.head.appendChild(script)
+        })
+
+        scriptCache.set(url, promise)
+
+        return promise
+      },
+      getCSS: (url, id) => {
+        if (cssCache.has(url)) {
+          return cssCache.get(url)
+        }
+
+        const promise = new Promise((resolve, reject) => {
+          const link = document.createElement('link')
+
+          link.rel = 'stylesheet'
+          link.href = url
+
+          if (id) {
+            link.id = id
+          }
+
+          link.onload = resolve
+          link.onerror = reject
+
+          document.head.appendChild(link)
+        })
+
+        cssCache.set(url, promise)
+
+        return promise
+      },
+      addGlobalFn: (key, fn, name = false, parent = window) => {
+        if (!false && key.startsWith('pjax')) return
+        const globalFn = parent.globalFn || {}
+        globalFn[key] = globalFn[key] || {}
+        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
+        parent.globalFn = globalFn
+      }
+    }
+  
+      
+      const metaThemeColor = document.querySelector('meta[name="theme-color"]')
+      const activateDarkMode = () => {
+        document.documentElement.dataset.theme = 'dark'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#0d0d0d')
+        }
+      }
+      const activateLightMode = () => {
+        document.documentElement.dataset.theme = 'light'
+        if (metaThemeColor !== null) {
+          metaThemeColor.setAttribute('content', '#ffffff')
+        }
+      }
+
+      btf.activateDarkMode = activateDarkMode
+      btf.activateLightMode = activateLightMode
+
+      const theme = saveToLocal.get('theme')
+    
+          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+        
+      
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
+      }
+    
+      
+    const detectApple = () => {
+      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+  
+    })()
+  </script><script>const GLOBAL_CONFIG = {
+  root: '/',
+  algolia: undefined,
+  localSearch: undefined,
+  translate: undefined,
+  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
+  copy: {
+    success: '复制成功',
+    error: '复制失败',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '',
+  dateSuffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  infinitegrid: {
+    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid@4.13.0/dist/infinitegrid.min.js',
+    buttonText: '加载更多'
+  },
+  isPhotoFigcaption: false,
+  islazyloadPlugin: true,
+  isAnchor: false,
+  percent: {
+    toc: true,
+    rightside: false,
+  },
+  autoDarkmode: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '标签: MTF',
+  isHighlightShrink: false,
+  isToc: false,
+  pageType: 'tag'
+}</script><link rel="stylesheet" href="/css/custom.css?v=1"><style>/*页面底色，柔和浅灰 */
+body {
+  background-color: #f7f7fa !important;
+  color: #333 !important;
+}
+#page {
+  background-color: #f7f7fa !important;
+}
+
+/*首页文章卡片，和侧边悬浮保持一致，只上浮不放大 */
+.recent-post-item {
+  overflow: visible !important;
+  border-radius: 18px !important;
+  background: #ffffff !important;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06) !important;
+  transition: all 0.3s ease !important;
+}
+.recent-post-item:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 10px 24px rgba(0,0,0,0.1) !important;
+}
+
+/* ================= 侧边栏整体美化 ================= */
+#aside-content {
+  gap: 18px !important;
+}
+
+#aside-content .card-widget {
+  background: #ffffff !important;
+  border: 1px solid #eef0f4 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06) !important;
+  padding: 20px 18px !important;
+  transition: all 0.3s ease !important;
+}
+
+#aside-content .card-widget:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1) !important;
+  border-color: #e4e7ed !important;
+}
+
+/* 卡片标题统一 */
+#aside-content .card-widget .card-title {
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  color: #2c3e50 !important;
+  border: none !important;
+  margin-bottom: 14px !important;
+  padding-bottom: 10px !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#aside-content .card-widget .card-title::before {
+  content: "";
+  display: inline-block;
+  width: 4px;
+  height: 14px;
+  background: linear-gradient(180deg, #74b9ff, #a29bfe);
+  border-radius: 2px;
+}
+
+/* ================= Follow Me 按钮 ================= */
+#aside-content .card-info .button,
+#aside-content .card-info .btn {
+  background: linear-gradient(135deg, #74b9ff, #a29bfe) !important;
+  border: none !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  padding: 8px 18px !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  box-shadow: 0 6px 14px rgba(116, 185, 255, 0.35) !important;
+  transition: all 0.3s ease !important;
+}
+
+#aside-content .card-info .button:hover,
+#aside-content .card-info .btn:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 10px 20px rgba(116, 185, 255, 0.45) !important;
+  filter: brightness(1.05) !important;
+}
+
+/* ================= Announcement 公告 ================= */
+#aside-content .card-announcement .card-content {
+  font-size: 13.5px !important;
+  line-height: 1.8 !important;
+  color: #5a6777 !important;
+  background: #f7f9fc !important;
+  border-radius: 14px !important;
+  padding: 16px !important;
+  border: 1px solid #eef2f7 !important;
+}
+ /* ================= Recent Posts 最新文章 ================= */
+#aside-content .recent-post-item {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 10px 4px !important;
+  transition: all 0.25s ease !important;
+  overflow: visible !important;
+}
+
+#aside-content .recent-post-item:hover {
+  background: #f4f6fb !important;
+  border-radius: 12px !important;
+  padding-left: 10px !important;
+}
+
+#aside-content .recent-post-item .recent-post-title {
+  font-size: 14px !important;
+  color: #34495e !important;
+  font-weight: 500 !important;
+}
+
+#aside-content .recent-post-item:hover .recent-post-title {
+  color: #4a6fa5 !important;
+}
+
+#aside-content .recent-post-item .recent-post-date {
+  font-size: 12px !important;
+  color: #95a5a6 !important;
+  margin-top: 4px !important;
+}
+
+/* ================= Archives 归档 ================= */
+#aside-content .card-archives ul,
+#aside-content .card-categories ul {
+  padding: 0 !important;
+  margin: 0 !important;
+  list-style: none;
+}
+
+#aside-content .card-archives ul li,
+#aside-content .card-categories ul li {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  padding: 10px 12px !important;
+  font-size: 13.5px !important;
+  color: #5a6777 !important;
+  background: #f7f9fc !important;
+  border-radius: 10px !important;
+  margin-bottom: 8px !important;
+  transition: all 0.25s ease !important;
+  border: 1px solid #eef2f7 !important;
+}
+
+#aside-content .card-archives ul li:hover,
+#aside-content .card-categories ul li:hover {
+  background: #eef4ff !important;
+  color: #4a6fa5 !important;
+  transform: translateX(4px) !important;
+}
+
+#aside-content .card-archives ul li span,
+#aside-content .card-categories ul li span {
+  background: #74b9ff !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  padding: 2px 10px !important;
+  font-size: 12px !important;
+}
+
+/* ================= Website Info 网站信息 ================= */
+#aside-content .card-webinfo .webinfo {
+  background: #f7f9fc !important;
+  border-radius: 14px !important;
+  padding: 16px !important;
+  border: 1px solid #eef2f7 !important;
+}
+
+#aside-content .card-webinfo .webinfo .item {
+  display: flex !important;
+  justify-content: space-between !important;
+  padding: 8px 0 !important;
+  font-size: 13.5px !important;
+  color: #5a6777 !important;
+  border-bottom: 1px dashed #dce2eb !important;
+}
+
+#aside-content .card-webinfo .webinfo .item:last-child {
+  border-bottom: none !important;
+}
+
+#aside-content .card-webinfo .webinfo .item .label {
+  color: #7f8c8d !important;
+}
+
+#aside-content .card-webinfo .webinfo .item .num {
+  color: #4a6fa5 !important;
+  font-weight: 600 !important;
+}
+
+/*导航栏磨砂透明，滚动前后两套 */
+#nav,
+#page-header.nav-fixed #nav {
+  background: rgba(255,255,255,0.85) !important;
+  backdrop-filter: blur(8px) !important;
+  border: none !important;
+}
+
+/*分割线弱化 */
+hr {
+  border: 0 !important;
+  height:1px !important;
+  background:#e2e2eb !important;
+}</style><meta name="generator" content="Hexo 8.1.2"><link rel="alternate" href="/atom.xml" title="Yuki" type="application/atom+xml">
+</head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-lazy-src="/img/123.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">2</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">2</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">0</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-house"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-box-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page" id="page-header"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">Yuki</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-house"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-box-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-user"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">MTF</h1></div></header><main class="layout hide-aside" id="content-inner"><div id="tag"><div class="article-sort-title">标签 - MTF</div><div class="article-sort"><div class="article-sort-item year">2026</div><div class="article-sort-item no-article-cover"><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-09-30T07:00:34.521Z" title="发表于 2026-09-30 15:00:34">2026-09-30</time></div><a class="article-sort-item-title" href="/2026/09/30/%E8%87%AA%E6%88%91%E4%BB%8B%E7%BB%8D/" title="自我介绍">自我介绍</a></div></div></div></div></main><footer id="footer"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By 晴雪、Yuki</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 8.1.2</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.7.0</a></span></div></div><style>html {
+  background-color: #f7f7fa !important;
+}</style></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js?v=5.7.0"></script><script src="/js/main.js?v=5.7.0"></script><script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1.14/dist/fancybox/fancybox.umd.min.js"></script><script src="https://cdn.jsdelivr.net/npm/vanilla-lazyload@19.1.3/dist/lazyload.iife.min.js"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
